@@ -1,5 +1,5 @@
 import './App.css';
-import Calendario from './pages/Calendario';
+import Calendario from './components/Calendario';
 
 function App() {
   
