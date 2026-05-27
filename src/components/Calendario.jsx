@@ -5,9 +5,8 @@ import { Calendar, momentLocalizer } from 'react-big-calendar';
 import withDragAndDrop from 'react-big-calendar/lib/addons/dragAndDrop';
 
 import "react-big-calendar/lib/css/react-big-calendar.css";
-import 'react-big-calendar/lib/addons/dragAndDrop/styles.css';
 
-import './components/Components-Calendario-css.css';
+import './Components-Calendario-css.css';
 
 
 const DragAndDropCalendar = withDragAndDrop.default(Calendar);
@@ -39,15 +38,15 @@ const Calendario = () => {
 
 
   return (
-    <div style={{ height: '100vh', padding: '20px' }}>
+    <div className="calendar-wrapper">
       <DragAndDropCalendar
+      defaultDate={moment().toDate()}
+      defaultView="month"
       localizer={localizer}
       events={events}
       startAccessor="start"
       endAccessor="end"
       onEventDrop={moveEvent}
-      selectable
-      resizable
       />
     </div>
   )

@@ -1,24 +1,149 @@
-.calendar-container {
-  height: 100vh;
-  padding: 20px;
+.calendar-page {
+  width: 100%;
+
+  min-height: 100vh;
+
+  background: #f6f8fc;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 30px;
 }
 
-.calendar {
-  height: 100%;
+/* CARD */
+
+.calendar-wrapper {
+  width: 100%;
+
+  max-width: 1200px;
+
+  height: 800px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  border: 1px solid #dadce0;
+
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
 }
+
+/* CALENDÁRIO */
+
+.rbc-calendar {
+  height: 100% !important;
+
+  font-family: Arial, sans-serif;
+}
+
+/* TOOLBAR */
 
 .rbc-toolbar {
   margin-bottom: 20px;
 }
 
-.rbc-toolbar button {
-  background: white;
-  border: 1px solid #dadce0;
-  padding: 8px 16px;
-  border-radius: 20px;
-  cursor: pointer;
+.rbc-toolbar-label {
+  font-size: 28px;
+
+  font-weight: 400;
+
+  color: #3c4043;
 }
 
-.rbc-toolbar button:hover {
-  background: #f1f3f4;
+/* BOTÕES */
+
+.rbc-btn-group button {
+  background: white !important;
+
+  border: 1px solid #dadce0 !important;
+
+  color: #3c4043 !important;
+
+  padding: 8px 16px !important;
+
+  border-radius: 20px !important;
+
+  transition: 0.2s;
+}
+
+.rbc-btn-group button:hover {
+  background: #f1f3f4 !important;
+}
+
+/* BOTÃO ATIVO */
+
+.rbc-btn-group button.rbc-active {
+  background: #1a73e8 !important;
+
+  color: white !important;
+
+  border-color: #1a73e8 !important;
+}
+
+/* DIA ATUAL */
+
+.rbc-today {
+  background: #e8f0fe !important;
+}
+
+/* EVENTOS */
+
+.rbc-event {
+  background: #1a73e8 !important;
+
+  border: none !important;
+
+  border-radius: 6px !important;
+
+  font-size: 12px;
+
+  padding: 2px 6px !important;
+}
+
+/* CABEÇALHO */
+
+.rbc-header {
+  border: none !important;
+
+  padding: 12px;
+
+  color: #5f6368;
+
+  font-weight: 500;
+}
+
+/* GRID */
+
+.rbc-month-view {
+  border: 1px solid #e8eaed !important;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+}
+
+/* LINHAS */
+
+.rbc-month-row {
+  border-top: 1px solid #f1f3f4 !important;
+}
+
+/* CÉLULAS */
+
+.rbc-day-bg:hover {
+  background: #f8f9fa;
+}
+
+/* DATAS */
+
+.rbc-date-cell {
+  padding: 6px;
+
+  color: #5f6368;
 }
